@@ -14,7 +14,7 @@ export const projects: Project[] = [
       'Persistent file-based data storage',
     ],
     tech: ['Java', 'OOP', 'Collections', 'File Handling'],
-    githubUrl: '', // TODO: confirm repo URL
+    githubUrl: 'https://github.com/shyamsundhar-30/Personal-Finance-Tracker',
   },
   {
     slug: 'educore',
@@ -29,7 +29,7 @@ export const projects: Project[] = [
       'Modular, scalable architecture',
     ],
     tech: ['JavaScript', 'HTML', 'CSS', 'Database Integration'],
-    githubUrl: '', // TODO: confirm repo URL
+    githubUrl: 'https://github.com/shyamsundhar-30/Student-Management-System',
   },
   {
     slug: 'electra',
@@ -44,6 +44,6 @@ export const projects: Project[] = [
       'Secure database-backed operations',
     ],
     tech: ['Python', 'HTML', 'CSS', 'Database'],
-    githubUrl: '', // TODO: confirm repo URL
+    githubUrl: 'https://github.com/shyamsundhar-30/Election-Management-System',
   },
 ];

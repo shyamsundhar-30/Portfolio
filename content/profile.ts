@@ -2,7 +2,7 @@ import type { ProfileStat } from '@/types';
 
 export const profile = {
   name: 'Shyam Sundhar J',
-  headline: 'Shyam Sundhar J — Building Scalable Systems & Securing the Digital Frontier.',
+  headline: 'Building Scalable Systems & Securing the Digital Frontier.',
   subtitle:
     'Computer Science Engineering student focused on Backend Development, Cybersecurity, Software Engineering, and System Design.',
   about: [

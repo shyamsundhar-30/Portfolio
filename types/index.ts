@@ -34,6 +34,7 @@ export interface Certification {
   title: string;
   issuer: string;
   period: string;
+  url?: string;
 }
 
 export interface ProfileStat {
